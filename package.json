@@ -21,7 +21,7 @@
     "@mantine/core": "9.8.2",
     "@mantine/hooks": "9.8.2",
     "@mdx-js/react": "^3.0.0",
-    "@tabler/icons-react": "3.52.0",
+    "@tabler/icons-react": "3.53.0",
     "clsx": "^2.0.0",
     "prism-react-renderer": "^2.3.0",
     "react": "^19.3.1",
