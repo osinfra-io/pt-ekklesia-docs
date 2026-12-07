@@ -2378,10 +2378,10 @@
   resolved "https://registry.yarnpkg.com/@leichtgewicht/ip-codec/-/ip-codec-2.0.5.tgz#4fc56c15c580b9adb7dc3c333a134e540b44bfb1"
   integrity sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw==
 
-"@mantine/core@9.8.2":
-  version "9.8.2"
-  resolved "https://registry.yarnpkg.com/@mantine/core/-/core-9.8.2.tgz#7fa6b8ebf4e544009c4ea78c8f3ceba693d89f65"
-  integrity sha512-PEBlIr5A80Indc8mIp+JcMzmmtv2YioubzXsLossk4cDhgm3YX2DBFQi/hQknmOaU6wt9h8l4T8s4gh6WPM21Q==
+"@mantine/core@9.8.3":
+  version "9.8.3"
+  resolved "https://registry.yarnpkg.com/@mantine/core/-/core-9.8.3.tgz#55bc1b8945ef5e5ecc6a84c77c29e9344a5c76cc"
+  integrity sha512-Ec+PLOh7tk+CRAAgCpgy8Ut31keF4+IIVsZxd4DeP7xJ7PYmI7l+Ct757RkuM+lcmigT3Q0QHSc1Wwsfqz7rxA==
   dependencies:
     "@floating-ui/react" "^0.27.20"
     clsx "^2.1.1"
@@ -2389,10 +2389,10 @@
     react-remove-scroll "^2.7.2"
     type-fest "^5.10.0"
 
-"@mantine/hooks@9.8.2":
-  version "9.8.2"
-  resolved "https://registry.yarnpkg.com/@mantine/hooks/-/hooks-9.8.2.tgz#af5ef6de9ccbb302b5ee40b1553cec455b9b8006"
-  integrity sha512-BZa+6fLEvAxaos2qInPZfNzq0k1WSIIkHA3CdD4quozJhmp7Kt1KE05YAkVPNrPisCx3c5YgmkRqtu9NcRegCw==
+"@mantine/hooks@9.8.3":
+  version "9.8.3"
+  resolved "https://registry.yarnpkg.com/@mantine/hooks/-/hooks-9.8.3.tgz#b369a2d3f0faad20052f2e4df6c4a58b61a88563"
+  integrity sha512-TZR/muFZvFXBp7H0DKUfYTKitDuiCHdkafuOdO5foor9na6y80ENl426Ow2Dy/sMVwAmCUVWUmcr3gVBaLpUjQ==
 
 "@mdx-js/mdx@^3.0.0":
   version "3.1.1"
@@ -2876,17 +2876,17 @@
   dependencies:
     defer-to-connect "^2.0.1"
 
-"@tabler/icons-react@3.53.0":
-  version "3.53.0"
-  resolved "https://registry.yarnpkg.com/@tabler/icons-react/-/icons-react-3.53.0.tgz#60fdddc71ca555b86caa6a6dd642b46fc03f26a0"
-  integrity sha512-uaj3Pne8ULNIOhYYHCX1kK6q1AVzxB2qCoyRnb67Q36YTA+1ctSmrrzZS/VptG/OQWOsXYz4prA7lQMTG2llcw==
+"@tabler/icons-react@3.54.0":
+  version "3.54.0"
+  resolved "https://registry.yarnpkg.com/@tabler/icons-react/-/icons-react-3.54.0.tgz#d0283a69f2d2ac0f8073c22a4f52f7c8fbc88a3f"
+  integrity sha512-KK6d4X2kBMma9IQ3MpVM6tTw/va3Zq0m1sG4ZvjnlhBNY8oQ9Slx8DmYf9AQbrG2B4f27LlR4tLM1T0sKopeHA==
   dependencies:
-    "@tabler/icons" "3.53.0"
+    "@tabler/icons" "3.54.0"
 
-"@tabler/icons@3.53.0":
-  version "3.53.0"
-  resolved "https://registry.yarnpkg.com/@tabler/icons/-/icons-3.53.0.tgz#4b7f1a2b25cda1197f514c080dbe2cf91bf31722"
-  integrity sha512-7V77PESErZob7+Ie4ibDs9tjRoMmZyjr3RpxRK3KLJejwggzxrkhVunbQ7xGYewjwdUyPc6dHpMvvft0prkkzQ==
+"@tabler/icons@3.54.0":
+  version "3.54.0"
+  resolved "https://registry.yarnpkg.com/@tabler/icons/-/icons-3.54.0.tgz#d7f2d310f368ef225b0639ab1acb7bfea3df01e2"
+  integrity sha512-Qak+rt5Q89k2fa5yQOE8IulUDoUJneuzEHMJ3NOQf5mvSnmlCY5xARiCi60ba4Doxqv+KbYOhzWtCauehEitBA==
 
 "@tybys/wasm-util@^0.10.0":
   version "0.10.4"
