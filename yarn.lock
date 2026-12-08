@@ -2876,17 +2876,17 @@
   dependencies:
     defer-to-connect "^2.0.1"
 
-"@tabler/icons-react@3.54.0":
-  version "3.54.0"
-  resolved "https://registry.yarnpkg.com/@tabler/icons-react/-/icons-react-3.54.0.tgz#d0283a69f2d2ac0f8073c22a4f52f7c8fbc88a3f"
-  integrity sha512-KK6d4X2kBMma9IQ3MpVM6tTw/va3Zq0m1sG4ZvjnlhBNY8oQ9Slx8DmYf9AQbrG2B4f27LlR4tLM1T0sKopeHA==
+"@tabler/icons-react@3.55.0":
+  version "3.55.0"
+  resolved "https://registry.yarnpkg.com/@tabler/icons-react/-/icons-react-3.55.0.tgz#657354263ac40c891b669b53eee02f2432d9e3aa"
+  integrity sha512-TP9yU6JrXBeVbgf3u7nqBR9qKZCetn+alXJFd+JU7KmNVefabQbnmVLzsvXnM0FTFP/a7P35jZQUN+QTLALdfw==
   dependencies:
-    "@tabler/icons" "3.54.0"
+    "@tabler/icons" "3.55.0"
 
-"@tabler/icons@3.54.0":
-  version "3.54.0"
-  resolved "https://registry.yarnpkg.com/@tabler/icons/-/icons-3.54.0.tgz#d7f2d310f368ef225b0639ab1acb7bfea3df01e2"
-  integrity sha512-Qak+rt5Q89k2fa5yQOE8IulUDoUJneuzEHMJ3NOQf5mvSnmlCY5xARiCi60ba4Doxqv+KbYOhzWtCauehEitBA==
+"@tabler/icons@3.55.0":
+  version "3.55.0"
+  resolved "https://registry.yarnpkg.com/@tabler/icons/-/icons-3.55.0.tgz#943fea1b389fad0b7b583906a0f7e812b9afc49a"
+  integrity sha512-ngGMQcduaI9os/6YY7tcWaJamGBNSwZXdpPtfuqw+zV42//tb1JFMZNqJoFeXnLQU9EwHqX9UfR9vxUodNKZkg==
 
 "@tybys/wasm-util@^0.10.0":
   version "0.10.4"
