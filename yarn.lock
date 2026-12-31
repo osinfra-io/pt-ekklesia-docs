@@ -2378,10 +2378,10 @@
   resolved "https://registry.yarnpkg.com/@leichtgewicht/ip-codec/-/ip-codec-2.0.5.tgz#4fc56c15c580b9adb7dc3c333a134e540b44bfb1"
   integrity sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw==
 
-"@mantine/core@9.9.1":
-  version "9.9.1"
-  resolved "https://registry.yarnpkg.com/@mantine/core/-/core-9.9.1.tgz#d33beee7e0cd6b138d263db1f88a0deae02191e5"
-  integrity sha512-lYIznzrcdky/bdUKU4ThX7ixaMioqwNIVkSr11SAQZF6OSbHJO2N3IFttT4b+7RI4tAFAKF4AAQFt9rnvl35bw==
+"@mantine/core@9.9.2":
+  version "9.9.2"
+  resolved "https://registry.yarnpkg.com/@mantine/core/-/core-9.9.2.tgz#6c68c2c8f14af858b1b265519f43e42ff0fcb2de"
+  integrity sha512-DhzRQO9TJDHTAyfhWcMKufWrjl9hfGUibD7rVKSAezHzz65UZn/m0ZniFogYhMtRarQiGYK+WU1xTvBYM9XrWA==
   dependencies:
     "@floating-ui/react" "^0.27.20"
     clsx "^2.1.1"
@@ -2389,10 +2389,10 @@
     react-remove-scroll "^2.7.2"
     type-fest "^5.10.0"
 
-"@mantine/hooks@9.9.1":
-  version "9.9.1"
-  resolved "https://registry.yarnpkg.com/@mantine/hooks/-/hooks-9.9.1.tgz#fcc91718ec66c28e40f0b77eb73fed221facd5df"
-  integrity sha512-kugNec0Gd0Q5o0sRAQjPRHX+ItbYf42KkjaWS4b8WzQB9BCznpWaZvBjenOF6eTgwjnId0rjiI8GmSVE04yMMw==
+"@mantine/hooks@9.9.2":
+  version "9.9.2"
+  resolved "https://registry.yarnpkg.com/@mantine/hooks/-/hooks-9.9.2.tgz#4dcab9927b039d670bcc535a833b28b218378290"
+  integrity sha512-1CC1enLKlQ8n9x5lAV/ejhL+Wq8ie6Jtu8oSRiHuVJ0wjKRo+5I5y5ApRbuFVDImCkZBRsmKAMmcHw1d2Itg2w==
 
 "@mdx-js/mdx@^3.0.0":
   version "3.1.1"
